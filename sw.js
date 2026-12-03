@@ -1,5 +1,5 @@
 // Troque o número da versão sempre que atualizar o index.html
-const V = "prazos-v2";
+const V = "prazos-v4";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
